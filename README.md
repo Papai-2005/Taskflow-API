@@ -187,7 +187,7 @@ A running MongoDB instance or an accessible MongoDB connection URI is required.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Papai-2005/Taskflow-API.git
 ```
 
 Navigate into the project directory:
